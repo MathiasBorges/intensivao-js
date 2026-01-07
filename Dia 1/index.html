@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livro de áudio - Dom Casmurro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/dom-casmurro.jpeg" type="image">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app">
+        <img src="images/dom-casmurro.jpeg" alt="Imagem do Livro">
+        <audio src="dom-casmurro/1.mp3"></audio>
+        <div class="textos-audio">
+            <p class="nome-capitulo" style="color: yellow;">Capítulo 1</p>
+            <p>Machado de Assis</p>
+            <p class="tocando" style="color: green; display: none;margin: 0;">Tocando...</p>
+        </div>
+    
+        <div class="botoes">
+            <button class="voltar bi bi-skip-backward" onclick="voltarFaixa()"></button>
+            <button class="tocar bi bi-play" onclick="tocar_pausar_faixa()"></button>
+            <button class="avancar bi bi-skip-forward" onclick="avancarFaixa()"></button>
+        </div>
+    </div>
+
+</body>
+</html>

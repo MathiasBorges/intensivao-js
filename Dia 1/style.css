@@ -1,0 +1,96 @@
+*{
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: #343434;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+    font-family:sans-serif;
+    overflow: hidden;
+}
+
+.app{
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+    background-color:#583a75;
+    padding: 1.5%;
+    border-radius: 0;
+    box-shadow: -14px 19px 25px -6px black;
+}
+
+img{
+    width: 60%;height: auto;border-radius: 15px;
+    box-shadow: 5px 10px 25px black;
+    margin-top: 1vh;
+}
+.textos-audio{
+    padding: 2.5%;
+    width: 100%;
+    color: #fff;
+    line-height: 35px;
+    font-size: 2.5vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.tocando{
+    animation:tocandoPassos 1.5s infinite steps(10) alternate;
+    overflow: hidden;white-space: nowrap;
+}
+@keyframes tocandoPassos {
+    from{
+        width: 0ch;
+        rotate: -5deg;
+    }to{
+        rotate: 10deg;
+        width: 10ch;
+    }
+}
+
+.botoes{
+    margin: 2.5%;
+    display: flex;
+    width: 100%;
+    justify-content:space-around; 
+    margin-bottom: 3vh;   
+}
+
+.botoes button{
+    outline: none;
+    border: none;
+    background: transparent;
+    scale: 2;
+    padding: 0.5% 0.5% 0.2% 0.5%;
+    cursor: pointer;
+    transition: .5s ease-in-out;
+    color: #fff;
+    border-radius: 50%;
+
+}
+
+.botoes button:hover{
+    color: indianred;
+    background: #fff;
+    border: 0px solid black;
+    scale: 2.5;
+}
+
+@media screen and (max-width:768px){
+    .app{
+        width: 80%;
+    }
+}
